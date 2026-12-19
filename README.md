@@ -3,12 +3,16 @@
 A portable, automated RF direction finder for search-and-rescue, wildlife tracking and beacon localization. Instead of manually rotating a single antenna, it uses a **fixed four-antenna receiving array** and **real-time embedded signal processing** to estimate the bearing of a LoRa beacon.
 
 <p align="center">
-  <img src="RF_Images/Complete%20Setup.jpeg" alt="Complete setup" width="70%">
+  <a href="https://drive.google.com/file/d/1jsdslnfvqD9RBr5KtYkQLovUbqjyTaZN/view?usp=sharing">
+    <img src="RF_Images/Complete%20Setup.jpeg" alt="Click to watch the demo video" width="70%">
+  </a>
+  <br>
+  ▶ <b>Click the image to watch the demo video</b>
 </p>
 
 > **Target performance:** about 10°–15° mean absolute bearing error over 50–500 m in open ground, at a 5 Hz refresh rate. Real-world accuracy is limited mainly by multipath reflections (e.g. near buildings) and by per-channel and magnetometer calibration. Measured field results will be added after testing.
 
-**Demo video:** [`RF_Demo video/RF Directional Finder for Search and Rescue.mp4`](<RF_Demo video/RF Directional Finder for Search and Rescue.mp4>)
+**Demo video:** [Watch on Google Drive](https://drive.google.com/file/d/1jsdslnfvqD9RBr5KtYkQLovUbqjyTaZN/view?usp=sharing) · [Open the file in this repo](<RF_Demo video/RF Directional Finder for Search and Rescue.mp4>)
 
 ---
 
@@ -214,8 +218,8 @@ CSV logs can be used for offline angle-of-arrival and machine-learning experimen
 
 ## Team
 
-- Samuel Joshua J
 - Lokeshkumar K
+- Samuel Joshua J
 - Suresh K
 
 **Supervisor:** Mr. Radha Krishnan K
